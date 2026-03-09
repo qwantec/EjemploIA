@@ -1,0 +1,412 @@
+/* ===========================================
+   NEO-BRUTALISM DESIGN SYSTEM
+   Dashboard de IA con Gatitos
+   =========================================== */
+
+/* CSS Variables */
+:root {
+  /* Colors */
+  --brutal-black: #000000;
+  --brutal-white: #FFFDF7;
+  --brutal-yellow: #FFE500;
+  --brutal-pink: #FF6B9D;
+  --brutal-cyan: #00D4FF;
+  --brutal-lime: #ADFF2F;
+  --brutal-orange: #FF9500;
+  --brutal-purple: #C77DFF;
+  
+  /* Borders & Shadows */
+  --brutal-border: 3px solid var(--brutal-black);
+  --brutal-border-thick: 4px solid var(--brutal-black);
+  --brutal-shadow: 6px 6px 0px var(--brutal-black);
+  --brutal-shadow-sm: 4px 4px 0px var(--brutal-black);
+  --brutal-shadow-hover: 8px 8px 0px var(--brutal-black);
+  
+  /* Typography */
+  --font-display: 'Archivo Black', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  
+  /* Spacing */
+  --brutal-radius: 12px;
+}
+
+/* Global Typography */
+body {
+  font-family: var(--font-body) !important;
+  background-color: var(--brutal-white) !important;
+  background-image: 
+    radial-gradient(circle at 1px 1px, rgba(0,0,0,0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+h1, h2, h3, h4, h5, h6,
+.text-h1, .text-h2, .text-h3, .text-h4, .text-h5, .text-h6,
+.v-card-title {
+  font-family: var(--font-display) !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* ===========================================
+   BRUTAL CARD STYLES
+   =========================================== */
+
+.brutal-card {
+  border: var(--brutal-border) !important;
+  box-shadow: var(--brutal-shadow) !important;
+  background: var(--brutal-white) !important;
+  transition: all 0.15s ease !important;
+}
+
+.brutal-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--brutal-shadow-hover) !important;
+}
+
+.brutal-card--yellow {
+  background: var(--brutal-yellow) !important;
+}
+
+.brutal-card--pink {
+  background: var(--brutal-pink) !important;
+}
+
+.brutal-card--cyan {
+  background: var(--brutal-cyan) !important;
+}
+
+.brutal-card--lime {
+  background: var(--brutal-lime) !important;
+}
+
+.brutal-card--orange {
+  background: var(--brutal-orange) !important;
+}
+
+.brutal-card--purple {
+  background: var(--brutal-purple) !important;
+}
+
+/* ===========================================
+   BRUTAL BUTTON STYLES
+   =========================================== */
+
+.brutal-btn {
+  border: var(--brutal-border) !important;
+  box-shadow: var(--brutal-shadow-sm) !important;
+  font-family: var(--font-display) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  transition: all 0.1s ease !important;
+}
+
+.brutal-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--brutal-shadow) !important;
+}
+
+.brutal-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--brutal-black) !important;
+}
+
+/* ===========================================
+   BRUTAL CHIP/TAG STYLES
+   =========================================== */
+
+.brutal-chip {
+  border: 2px solid var(--brutal-black) !important;
+  font-weight: 700 !important;
+  box-shadow: 2px 2px 0px var(--brutal-black) !important;
+}
+
+/* ===========================================
+   BRUTAL IMAGE CONTAINER
+   =========================================== */
+
+.brutal-img {
+  border: var(--brutal-border) !important;
+  box-shadow: var(--brutal-shadow-sm) !important;
+  overflow: hidden;
+}
+
+/* ===========================================
+   SIDEBAR / NAVIGATION DRAWER
+   =========================================== */
+
+.brutal-drawer {
+  border-right: var(--brutal-border-thick) !important;
+  background: var(--brutal-yellow) !important;
+}
+
+.brutal-drawer .v-list-item {
+  border: 2px solid transparent;
+  margin: 4px 8px;
+  border-radius: var(--brutal-radius);
+  transition: all 0.15s ease;
+}
+
+.brutal-drawer .v-list-item:hover {
+  border-color: var(--brutal-black);
+  background: var(--brutal-white) !important;
+  box-shadow: var(--brutal-shadow-sm);
+  transform: translate(-2px, -2px);
+}
+
+.brutal-drawer .v-list-item--active {
+  border-color: var(--brutal-black) !important;
+  background: var(--brutal-white) !important;
+  box-shadow: var(--brutal-shadow-sm) !important;
+}
+
+/* ===========================================
+   APP BAR
+   =========================================== */
+
+.brutal-appbar {
+  border-bottom: var(--brutal-border-thick) !important;
+  background: var(--brutal-pink) !important;
+}
+
+/* ===========================================
+   BRUTAL HERO SECTION
+   =========================================== */
+
+.brutal-hero {
+  border: var(--brutal-border-thick) !important;
+  box-shadow: var(--brutal-shadow) !important;
+  background: var(--brutal-cyan) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.brutal-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: 
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 10px,
+      rgba(0,0,0,0.03) 10px,
+      rgba(0,0,0,0.03) 20px
+    );
+  pointer-events: none;
+}
+
+/* ===========================================
+   BRUTAL STATS CARD
+   =========================================== */
+
+.brutal-stat {
+  border: var(--brutal-border) !important;
+  text-align: center;
+  padding: 1.5rem;
+  transition: all 0.15s ease;
+}
+
+.brutal-stat:hover {
+  transform: rotate(-2deg) scale(1.02);
+}
+
+.brutal-stat__value {
+  font-family: var(--font-display) !important;
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.brutal-stat__label {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  margin-top: 0.5rem;
+}
+
+/* ===========================================
+   BRUTAL LIST ITEMS
+   =========================================== */
+
+.brutal-list-item {
+  border: 2px solid var(--brutal-black) !important;
+  margin-bottom: 8px !important;
+  border-radius: var(--brutal-radius) !important;
+  box-shadow: 3px 3px 0px var(--brutal-black) !important;
+}
+
+/* ===========================================
+   BRUTAL TIMELINE
+   =========================================== */
+
+.brutal-timeline .v-timeline-item__body {
+  border: var(--brutal-border) !important;
+  border-radius: var(--brutal-radius) !important;
+  box-shadow: var(--brutal-shadow-sm) !important;
+  background: var(--brutal-white) !important;
+  padding: 1rem !important;
+  margin-bottom: 1rem !important;
+}
+
+/* ===========================================
+   BRUTAL EXPANSION PANELS
+   =========================================== */
+
+.brutal-panels .v-expansion-panel {
+  border: var(--brutal-border) !important;
+  margin-bottom: 8px !important;
+  box-shadow: var(--brutal-shadow-sm) !important;
+}
+
+.brutal-panels .v-expansion-panel-title {
+  font-family: var(--font-display) !important;
+}
+
+/* ===========================================
+   ROTATED ACCENT CARDS
+   =========================================== */
+
+.brutal-tilt-left {
+  transform: rotate(-2deg);
+}
+
+.brutal-tilt-right {
+  transform: rotate(2deg);
+}
+
+.brutal-tilt-left:hover,
+.brutal-tilt-right:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+/* ===========================================
+   MARQUEE / TICKER STYLES
+   =========================================== */
+
+.brutal-marquee {
+  border-top: var(--brutal-border);
+  border-bottom: var(--brutal-border);
+  background: var(--brutal-black);
+  color: var(--brutal-yellow);
+  padding: 0.5rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.brutal-marquee__content {
+  display: inline-block;
+  animation: marquee 20s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ===========================================
+   STICKER / BADGE STYLES
+   =========================================== */
+
+.brutal-sticker {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border: 2px solid var(--brutal-black);
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: 2px 2px 0px var(--brutal-black);
+  transform: rotate(-3deg);
+}
+
+/* ===========================================
+   SECTION HEADERS
+   =========================================== */
+
+.brutal-section-header {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  position: relative;
+  display: inline-block;
+}
+
+.brutal-section-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: var(--brutal-yellow);
+  z-index: -1;
+}
+
+/* ===========================================
+   ANIMATIONS
+   =========================================== */
+
+@keyframes brutal-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes brutal-shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-3deg); }
+  75% { transform: rotate(3deg); }
+}
+
+.brutal-bounce {
+  animation: brutal-bounce 0.5s ease;
+}
+
+.brutal-shake:hover {
+  animation: brutal-shake 0.3s ease;
+}
+
+/* ===========================================
+   SCROLLBAR STYLING
+   =========================================== */
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--brutal-white);
+  border-left: var(--brutal-border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--brutal-black);
+  border: 2px solid var(--brutal-white);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brutal-pink);
+}
+
+/* ===========================================
+   UTILITY CLASSES
+   =========================================== */
+
+.brutal-border { border: var(--brutal-border) !important; }
+.brutal-border-thick { border: var(--brutal-border-thick) !important; }
+.brutal-shadow { box-shadow: var(--brutal-shadow) !important; }
+.brutal-shadow-sm { box-shadow: var(--brutal-shadow-sm) !important; }
+.brutal-radius { border-radius: var(--brutal-radius) !important; }
+
+.bg-brutal-yellow { background-color: var(--brutal-yellow) !important; }
+.bg-brutal-pink { background-color: var(--brutal-pink) !important; }
+.bg-brutal-cyan { background-color: var(--brutal-cyan) !important; }
+.bg-brutal-lime { background-color: var(--brutal-lime) !important; }
+.bg-brutal-orange { background-color: var(--brutal-orange) !important; }
+.bg-brutal-purple { background-color: var(--brutal-purple) !important; }
+
+.font-display { font-family: var(--font-display) !important; }
+.font-body { font-family: var(--font-body) !important; }
